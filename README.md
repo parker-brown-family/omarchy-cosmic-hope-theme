@@ -45,6 +45,9 @@ Every app takes its colours from [`colors.toml`](colors.toml) through Omarchy's 
 <td width="50%" align="center"><a href="backgrounds/3-midnight.jpg"><img src="backgrounds/3-midnight.jpg" alt="The church across the river at midnight, with a moored boat and the telescope on its hill"></a><br><b>3 · Midnight</b></td>
 <td width="50%" align="center"><a href="backgrounds/4-the-last-lamp.jpg"><img src="backgrounds/4-the-last-lamp.jpg" alt="A single street lamp on a hill path, the church beyond the river"></a><br><b>4 · The last lamp</b></td>
 </tr>
+<tr>
+<td colspan="2" align="center"><a href="backgrounds/5-from-the-hill.jpg"><img src="backgrounds/5-from-the-hill.jpg" alt="The lit town and its church under a faint dome, seen from beneath the telescope on its hill, as a steamer comes up the river"></a><br><b>5 · From the hill</b></td>
+</tr>
 </table>
 
 Parker Brown made the paintings for this theme with OpenAI's image tools in December 2026. Each is 2560 × 1440.
