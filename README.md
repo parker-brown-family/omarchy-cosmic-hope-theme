@@ -4,7 +4,7 @@ A dark Omarchy theme for a river city in the rain. The church stands at the hear
 
 The colours come from that picture: midnight blue ground, gold for the church, ember for the street lamps, and rose for the sky.
 
-![Cosmic Hope: a white church with gold domes at sunset, seen from the wheelhouse of a small boat](preview.png)
+![Cosmic Hope: a white church with gold domes at sunset, seen from the wheelhouse of a small boat, with the palette card in the corner](preview.png)
 
 ## Install
 
